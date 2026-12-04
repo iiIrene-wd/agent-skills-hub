@@ -28,3 +28,21 @@ The exact bundled file inventory is in [sources.lock.json](../data/sources.lock.
 ## Maintaining Agent Skills snapshots
 
 When updating a package, inspect the new upstream revision and its license before copying. Keep its full folder and notices, record new hashes, and run node scripts/verify.mjs. Do not replace a pinned snapshot with dynamically downloaded instructions while describing it as fixed.
+
+## Additional reviewed AI Agent Skills sources
+
+See [the AGNT source review](agnt-skill-source-review.md) for all 45 repository checks and [the machine-readable record](../data/agnt-source-review.json) for their current license metadata. Nine new packages are pinned independently from the older snapshots:
+
+| Included skill | Fixed source |
+| --- | --- |
+| content-production | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/content-production) |
+| content-strategy | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/content-strategy) |
+| marketing-context | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/marketing-context) |
+| seo-audit | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/seo-audit) |
+| brand-guidelines | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/brand-guidelines) |
+| local-seo-manager | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/local-seo-manager) |
+| programmatic-seo | [alirezarezvani/claude-skills @ 40b19f35dbeb989f87fae219f700cbc7af635a61](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/programmatic-seo) |
+| frontend-slides | [zarazhangrui/frontend-slides @ 9906a34d640d2111f724544cbc50f7f130569ae1](https://github.com/zarazhangrui/frontend-slides/tree/9906a34d640d2111f724544cbc50f7f130569ae1/plugins/frontend-slides/skills/frontend-slides) |
+| verification-before-completion | [obra/superpowers @ 22f0b463e7a5e579904dd6211a520321035526f7](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion) |
+
+Original skill contents remain unchanged, including any client-specific assumptions and optional integration steps. The copied folder set includes all files reported by each pinned upstream Git tree; blob identities were checked before copying.

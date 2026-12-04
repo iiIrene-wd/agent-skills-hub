@@ -1,8 +1,10 @@
 {
   "updatedOn": "2026-12-04",
-  "bundledSkills": 15,
-  "directoryEntries": 1311,
-  "directGitHubEntries": 718,
-  "directoryCategories": 78,
-  "upstreamFiles": 398
+  "bundledSkills": 24,
+  "directoryEntries": 1347,
+  "directGitHubEntries": 754,
+  "directoryCategories": 90,
+  "upstreamFiles": 512,
+  "agntReviewedTopics": 100,
+  "agntReviewedRepositories": 45
 }

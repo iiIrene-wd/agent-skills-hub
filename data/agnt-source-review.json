@@ -1,0 +1,1047 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-04",
+  "discoveryArticle": "https://agnt.gg/articles/agents/100-best-ai-agent-skills",
+  "scope": "Reviewed the article’s 100 numbered topics, followed their upstream sources and wrote this repository-level index independently. No article body, rankings, popularity figures, product promotions or bulk runtime instructions copied.",
+  "summary": {
+    "articleTopics": 100,
+    "githubRepositories": 45,
+    "newRepositoryLinks": 36,
+    "existingRepositoryLinks": 9,
+    "bundledSkillsAdded": 9
+  },
+  "sourceGaps": {
+    "registryAndOtherLinks": [
+      "https://medium.com/@unicodeveloper/10-must-have-skills-for-claude-and-any-coding-agent-in-2026-b5451b013051",
+      "https://clawhub.ai/mtsatryan/skills/ah-blog-writer",
+      "https://clawhub.ai/weird-aftertaste/skills/literature-review",
+      "https://clawhub.ai/aptratcn/skills/mcp-security-audit",
+      "https://clawhub.ai/dimitripantzos/skills/brand-voice-profile",
+      "https://clawhub.ai/jankutschera/skills/adhd-founder-planner",
+      "https://clawhub.ai/arnarsson/skills/docker-essentials",
+      "https://clawhub.ai/cellcog/skills/3d-model-generation-cellcog"
+    ],
+    "policy": "Registry entries and bundled client features were not repackaged without a separately checked source and license."
+  },
+  "notes": [
+    "Some article topics point to the same repository or a software tool rather than an independent SKILL.md package.",
+    "The content-creator entry in the marketing collection is deprecated; this update includes content-production, content-strategy and their marketing-context companion instead.",
+    "GitHub’s license field can be empty even when individual folders have terms. No inferred blanket MIT license is applied."
+  ],
+  "repositories": [
+    {
+      "repository": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Task-specific guidance for code review, simplification, security and engineering quality.",
+      "categories": [
+        "Development & Coding",
+        "Security & Compliance",
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        1,
+        53,
+        89
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "description": "A multi-domain collection covering marketing, content, product work and software engineering.",
+      "categories": [
+        "Content Creation & Writing",
+        "Security & Compliance",
+        "Business & Marketing"
+      ],
+      "articleEntryNumbers": [
+        41,
+        55,
+        62,
+        63
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "MIT license text inspected; notices retained for copied packages.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [
+        "content-production",
+        "content-strategy",
+        "marketing-context",
+        "seo-audit",
+        "brand-guidelines",
+        "local-seo-manager",
+        "programmatic-seo"
+      ],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": [
+        "content-production",
+        "content-strategy",
+        "marketing-context",
+        "seo-audit",
+        "brand-guidelines",
+        "local-seo-manager",
+        "programmatic-seo"
+      ]
+    },
+    {
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public examples for document work, design, testing and developing reusable skills.",
+      "categories": [
+        "Development & Coding",
+        "Design & Frontend",
+        "Document Processing",
+        "Content Creation & Writing",
+        "Creative & Media"
+      ],
+      "articleEntryNumbers": [
+        4,
+        16,
+        17,
+        19,
+        20,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        44,
+        92,
+        93
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": [
+        "algorithmic-art",
+        "canvas-design",
+        "frontend-design",
+        "internal-comms",
+        "mcp-builder",
+        "skill-creator",
+        "slack-gif-creator",
+        "theme-factory",
+        "web-artifacts-builder",
+        "webapp-testing",
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ]
+    },
+    {
+      "repository": "asklokesh/loki-mode",
+      "url": "https://github.com/asklokesh/loki-mode",
+      "description": "An agent-based software development system; review its runtime and integration requirements.",
+      "categories": [
+        "Enterprise & Industry-Specific"
+      ],
+      "articleEntryNumbers": [
+        98
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "NOASSERTION",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "atlassian/forge-skills",
+      "url": "https://github.com/atlassian/forge-skills",
+      "description": "Guidance for building Atlassian Forge applications and integrations.",
+      "categories": [
+        "Communication & Collaboration"
+      ],
+      "articleEntryNumbers": [
+        79
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Browser automation infrastructure; a software tool rather than one standalone instruction file.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        3
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "browserbase/skills",
+      "url": "https://github.com/browserbase/skills",
+      "description": "Browserbase-related browser and web automation skills.",
+      "categories": [
+        "Data & Analytics"
+      ],
+      "articleEntryNumbers": [
+        28
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A structured security-audit skill; findings still require evidence and review.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        51
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "coleam00/excalidraw-diagram-skill",
+      "url": "https://github.com/coleam00/excalidraw-diagram-skill",
+      "description": "Instructions and supporting resources for Excalidraw diagrams.",
+      "categories": [
+        "Design & Frontend"
+      ],
+      "articleEntryNumbers": [
+        22
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "A directory and skill collection spanning content, productivity and connected applications.",
+      "categories": [
+        "Development & Coding",
+        "Content Creation & Writing",
+        "Business & Marketing",
+        "Productivity & Automation",
+        "Communication & Collaboration",
+        "Creative & Media"
+      ],
+      "articleEntryNumbers": [
+        7,
+        10,
+        14,
+        39,
+        40,
+        43,
+        46,
+        47,
+        56,
+        57,
+        59,
+        66,
+        67,
+        75,
+        76,
+        94,
+        95
+      ],
+      "defaultBranch": "master",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "conorluddy/ios-simulator-skill",
+      "url": "https://github.com/conorluddy/ios-simulator-skill",
+      "description": "Agent guidance for Xcode and iOS simulator development workflows.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        12
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "elevenlabs/skills",
+      "url": "https://github.com/elevenlabs/skills",
+      "description": "Skills for ElevenLabs voice and audio workflows; provider setup is separate.",
+      "categories": [
+        "Creative & Media"
+      ],
+      "articleEntryNumbers": [
+        96
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "firecrawl/skills",
+      "url": "https://github.com/firecrawl/skills",
+      "description": "Skills for Firecrawl web search, scraping and crawling workflows.",
+      "categories": [
+        "Data & Analytics"
+      ],
+      "articleEntryNumbers": [
+        25
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "ISC",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "getsentry/sentry-agent-skills",
+      "url": "https://github.com/getsentry/sentry-agent-skills",
+      "description": "Agent skills for working with Sentry and its product workflows.",
+      "categories": [
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        86
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "getsentry/skills",
+      "url": "https://github.com/getsentry/skills",
+      "description": "Engineering skills covering code quality, review and development workflows.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        52
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community resources for GitHub Copilot, including instructions, agents and skills.",
+      "categories": [
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        82
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Google-maintained task guidance for working with its APIs and products.",
+      "categories": [
+        "Data & Analytics",
+        "Business & Marketing"
+      ],
+      "articleEntryNumbers": [
+        29,
+        61
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "googleworkspace/cli",
+      "url": "https://github.com/googleworkspace/cli",
+      "description": "A Google Workspace CLI with agent-oriented skills and integration resources.",
+      "categories": [
+        "Productivity & Automation",
+        "Communication & Collaboration"
+      ],
+      "articleEntryNumbers": [
+        65,
+        74
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "hashicorp/agent-skills",
+      "url": "https://github.com/hashicorp/agent-skills",
+      "description": "HashiCorp skills for infrastructure workflows, including Terraform-related tasks.",
+      "categories": [
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        87
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MPL-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "HubSpot/agent-cli-skills",
+      "url": "https://github.com/HubSpot/agent-cli-skills",
+      "description": "HubSpot-oriented agent and CLI workflows; account access is configured separately.",
+      "categories": [
+        "Business & Marketing"
+      ],
+      "articleEntryNumbers": [
+        58
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "description": "Hugging Face skills for machine-learning tooling and platform workflows.",
+      "categories": [
+        "Data & Analytics"
+      ],
+      "articleEntryNumbers": [
+        24
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "jthack/ffuf_claude_skill",
+      "url": "https://github.com/jthack/ffuf_claude_skill",
+      "description": "Guidance for ffuf web fuzzing in an explicitly authorized test environment.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        49
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "description": "Scientific research skills spanning analysis, literature and domain-specific tools.",
+      "categories": [
+        "Enterprise & Industry-Specific"
+      ],
+      "articleEntryNumbers": [
+        99
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "A security-testing software system; review scope, runtime and authorization requirements.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        48
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "AGPL-3.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "lackeyjb/playwright-skill",
+      "url": "https://github.com/lackeyjb/playwright-skill",
+      "description": "A Playwright automation skill for browser tasks and application testing.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        3
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "makenotion/skills",
+      "url": "https://github.com/makenotion/skills",
+      "description": "Notion-maintained skills for organizing and working with workspace information.",
+      "categories": [
+        "Communication & Collaboration"
+      ],
+      "articleEntryNumbers": [
+        78
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for engineering reasoning, planning, research, handoffs and productivity.",
+      "categories": [
+        "Productivity & Automation"
+      ],
+      "articleEntryNumbers": [
+        68,
+        71
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "mhattingpete/claude-skills-marketplace",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "description": "A marketplace collection with development, data and productivity-oriented skills.",
+      "categories": [
+        "Data & Analytics"
+      ],
+      "articleEntryNumbers": [
+        30
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "michalparkola/tapestry-skills",
+      "url": "https://github.com/michalparkola/tapestry-skills",
+      "description": "Skills for extracting and working with articles and media-related information.",
+      "categories": [
+        "Document Processing",
+        "Productivity & Automation"
+      ],
+      "articleEntryNumbers": [
+        37,
+        38,
+        72
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "microsoft/azure-skills",
+      "url": "https://github.com/microsoft/azure-skills",
+      "description": "Azure-focused agent skills and MCP configuration resources.",
+      "categories": [
+        "Enterprise & Industry-Specific"
+      ],
+      "articleEntryNumbers": [
+        100
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "Coding-behavior guidance emphasizing restrained, focused changes; not a full application toolkit.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        13
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "NeoLabHQ/context-engineering-kit",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+      "description": "Skills and workflow resources for planning, architecture and agent-assisted development.",
+      "categories": [
+        "Development & Coding",
+        "Productivity & Automation"
+      ],
+      "articleEntryNumbers": [
+        5,
+        8,
+        9,
+        69
+      ],
+      "defaultBranch": "master",
+      "archived": false,
+      "repositoryLicense": "GPL-3.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "A development methodology and skill framework for planning, debugging and verification.",
+      "categories": [
+        "Development & Coding",
+        "Data & Analytics"
+      ],
+      "articleEntryNumbers": [
+        2,
+        6,
+        7,
+        31
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "MIT license text inspected; notices retained for copied packages.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [
+        "verification-before-completion"
+      ],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": [
+        "verification-before-completion"
+      ]
+    },
+    {
+      "repository": "planetscale/database-skills",
+      "url": "https://github.com/planetscale/database-skills",
+      "description": "Database-oriented agent guidance from PlanetScale.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        11
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "PleasePrompto/notebooklm-skill",
+      "url": "https://github.com/PleasePrompto/notebooklm-skill",
+      "description": "A NotebookLM integration skill; authentication and environment requirements remain separate.",
+      "categories": [
+        "Communication & Collaboration"
+      ],
+      "articleEntryNumbers": [
+        80
+      ],
+      "defaultBranch": "master",
+      "archived": true,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "description": "Agent guidance for creating programmatic video with Remotion.",
+      "categories": [
+        "Creative & Media"
+      ],
+      "articleEntryNumbers": [
+        90
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "sanjay3290/ai-skills",
+      "url": "https://github.com/sanjay3290/ai-skills",
+      "description": "A collection of AI workflow skills, including research and connected tools.",
+      "categories": [
+        "Data & Analytics",
+        "Productivity & Automation",
+        "Communication & Collaboration",
+        "Creative & Media"
+      ],
+      "articleEntryNumbers": [
+        26,
+        27,
+        70,
+        74,
+        77,
+        79,
+        81,
+        91
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Apache-2.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "Shopify/agent-skills",
+      "url": "https://github.com/Shopify/agent-skills",
+      "description": "Shopify-maintained skills for platform-related development and workflows.",
+      "categories": [
+        "Business & Marketing"
+      ],
+      "articleEntryNumbers": [
+        60
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "A broad skill collection with discovery and workflow tooling.",
+      "categories": [
+        "Development & Coding"
+      ],
+      "articleEntryNumbers": [
+        15
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "description": "Supabase-maintained guidance for database and platform tasks.",
+      "categories": [
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        85
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills",
+      "description": "Security engineering and research skills from Trail of Bits.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        50
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "CC-BY-SA-4.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "trailofbits/skills-curated",
+      "url": "https://github.com/trailofbits/skills-curated",
+      "description": "A curated security skill collection; inspect individual sources and scope.",
+      "categories": [
+        "Security & Compliance"
+      ],
+      "articleEntryNumbers": [
+        49
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "CC-BY-SA-4.0",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "Guidance for React, web design and Vercel-related development workflows.",
+      "categories": [
+        "Design & Frontend",
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        18,
+        83
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "Not identified by GitHub",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "new repository URL added",
+      "bundledSkillsAvailable": []
+    },
+    {
+      "repository": "zarazhangrui/frontend-slides",
+      "url": "https://github.com/zarazhangrui/frontend-slides",
+      "description": "A skill for creating HTML presentations with supporting styles, templates and export tools.",
+      "categories": [
+        "Design & Frontend"
+      ],
+      "articleEntryNumbers": [
+        23
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "MIT license text inspected; notices retained for copied packages.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [
+        "frontend-slides"
+      ],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": [
+        "frontend-slides"
+      ]
+    },
+    {
+      "repository": "zxkane/aws-skills",
+      "url": "https://github.com/zxkane/aws-skills",
+      "description": "AWS-oriented skills for cloud development and infrastructure workflows.",
+      "categories": [
+        "DevOps & Infrastructure"
+      ],
+      "articleEntryNumbers": [
+        84
+      ],
+      "defaultBranch": "main",
+      "archived": false,
+      "repositoryLicense": "MIT",
+      "licenseReview": "Link only. Redistribution terms were not cleared in this update.",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "verifiedOn": "2026-12-04",
+      "bundledSkillsAdded": [],
+      "catalogAction": "existing repository URL reused",
+      "bundledSkillsAvailable": []
+    }
+  ]
+}

@@ -19,3 +19,7 @@ Performance, token savings and security claims in upstream documentation are not
 | [Playwright Best Practices](https://github.com/currents-dev/playwright-best-practices-skill) | A focused Playwright methodology skill |
 
 See [the complete indexed directory](agent-skills-directory.md) for additional links and [sources](sources.md) for fixed revisions.
+
+## Reviewed AI Agent Skills from the AGNT article
+
+Start with [the source review](agnt-skill-source-review.md) for content, SEO, design and media options. It separates downloadable folders from external projects, deduplicates existing repository URLs and records license limitations.

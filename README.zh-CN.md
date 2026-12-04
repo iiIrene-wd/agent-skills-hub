@@ -6,12 +6,14 @@
 
 ## 这个 Agent Skills 合集有什么
 
-- **15 个完整可下载的 Skill 文件夹**：包含指令、配套脚本或参考资料，以及对应许可。
-- **1,311 条站外资源索引**：按来源分为 78 类，其中 718 条直接链接 GitHub，其余指向外部发现页面。条目可能是一组技能或一个工具，不能当成 1,311 个独立安装包。
+- **24 个完整可下载的 Skill 文件夹**：包含指令、配套脚本或参考资料，以及对应许可。
+- **1,347 条站外资源索引**：按来源分为 90 类，其中 754 条直接链接 GitHub，其余指向外部发现页面。条目可能是一组技能或一个工具，不能当成 1,311 个独立安装包。
 - **英文详细教程与工作流示例**：说明如何下载、放入项目、调用、检查结果和排查问题。
 - **固定来源版本和文件校验记录**：方便核对收录的文件来自哪个版本。
 
 这次收录的是站外公开资源，没有加入 VibePaper 站内私有 Skill、本机个人 Skill 或平台内部指令。完整技能文件已核对复制完整性、许可和文件哈希；尚未逐个在 Agent 中执行测试。站外索引也不表示所有项目都经过实测。
+
+新增：[AGNT 清单上游核对](docs/agnt-skill-source-review.md)。核对了 100 个主题所引用的 45 个 GitHub 项目，新增 9 个完整技能包，涵盖内容生产、内容规划、SEO 检查、品牌规范和 HTML 演示等。外链条数不等于新增技能包数量。
 
 ## 按任务选择 Agent Skills
 
@@ -27,6 +29,9 @@
 | 开发 MCP 集成 | [mcp-builder](skills/mcp-builder) |
 | 测试本地网页 | [webapp-testing](skills/webapp-testing) |
 | 改进 Playwright 测试 | [playwright-best-practices](skills/playwright-best-practices) |
+| 做内容规划与文章 | [content-strategy](skills/content-strategy)、[content-production](skills/content-production) |
+| 做 SEO 与品牌检查 | [seo-audit](skills/seo-audit)、[brand-guidelines](skills/brand-guidelines) |
+| 做 HTML 演示文稿 | [frontend-slides](skills/frontend-slides) |
 | 找 SEO、营销、视频、数据库等技能 | [站外目录](docs/agent-skills-directory.md)，用浏览器查找关键词 |
 
 ## 从 GitHub 安装 Agent Skill

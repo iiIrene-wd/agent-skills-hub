@@ -30,6 +30,30 @@ The original canvas-design font files and their adjacent OFL license files are p
 
 ## Imported Agent Skills directory
 
-The descriptions, grouping and links in data/catalog.json and docs/agent-skills-directory.md are adapted from [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills/blob/e299ea59dfc94372b4d779c1de4fe98424a27782/README.md), revision e299ea59dfc94372b4d779c1de4fe98424a27782. The imported material is redistributed under its MIT license. The source copyright and complete permission notice are preserved in [licenses/voltagent-MIT.txt](licenses/voltagent-MIT.txt). Advertisements, sponsor banners and unrelated page elements were omitted; parsed list entries were grouped and deduplicated by URL.
+Entries marked `voltagent-directory` in data/catalog.json, and their grouping and descriptions in docs/agent-skills-directory.md, are adapted from [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills/blob/e299ea59dfc94372b4d779c1de4fe98424a27782/README.md), revision e299ea59dfc94372b4d779c1de4fe98424a27782. The imported material is redistributed under its MIT license. The source copyright and complete permission notice are preserved in [licenses/voltagent-MIT.txt](licenses/voltagent-MIT.txt). Advertisements, sponsor banners and unrelated page elements were omitted; parsed list entries were grouped and deduplicated by URL.
 
 A directory entry is a link, not a redistribution of the linked repository. Review that repository’s own terms before copying its files.
+
+## Additional redistributed AI Agent Skills
+
+These MIT packages retain all upstream files. A copy of the original repository-root LICENSE is included inside each folder. Original author and copyright statements remain unchanged.
+
+| Included folder | Fixed upstream source | License |
+| --- | --- | --- |
+| content-production | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/content-production) | [MIT](skills/content-production/LICENSE) |
+| content-strategy | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/content-strategy) | [MIT](skills/content-strategy/LICENSE) |
+| marketing-context | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/marketing-context) | [MIT](skills/marketing-context/LICENSE) |
+| seo-audit | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/seo-audit) | [MIT](skills/seo-audit/LICENSE) |
+| brand-guidelines | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/brand-guidelines) | [MIT](skills/brand-guidelines/LICENSE) |
+| local-seo-manager | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/local-seo-manager) | [MIT](skills/local-seo-manager/LICENSE) |
+| programmatic-seo | [source](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/programmatic-seo) | [MIT](skills/programmatic-seo/LICENSE) |
+| frontend-slides | [source](https://github.com/zarazhangrui/frontend-slides/tree/9906a34d640d2111f724544cbc50f7f130569ae1/plugins/frontend-slides/skills/frontend-slides) | [MIT](skills/frontend-slides/LICENSE) |
+| verification-before-completion | [source](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion) | [MIT](skills/verification-before-completion/LICENSE) |
+
+## AGNT discovery reference
+
+The [AGNT article](https://agnt.gg/articles/agents/100-best-ai-agent-skills) was used to discover upstream projects. The added review uses independently retrieved repository metadata and original notes; no article body, promotional copy, screenshots or editorial ranking is republished. External project licenses are not replaced by this collection’s MIT license.
+
+## Handraw Style external resource credit
+
+The existing directory links to [yang0/handraw-style](https://github.com/yang0/handraw-style), created by **yang0**. It remains an external resource; its source code and image gallery are not bundled here. Its additional attribution terms must be retained and clearly displayed when redistributing or deriving a package from it.

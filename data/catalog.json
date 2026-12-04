@@ -1866,7 +1866,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "netlify/netlify-functions",
@@ -9486,7 +9489,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "sujunmin/agy-ppt",
@@ -9536,7 +9542,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "obra/superpowers-lab",
@@ -10266,7 +10275,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "Rootly-AI-Labs/rootly-incident-responder",
@@ -10286,7 +10298,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "ramzesenok/iOS-Accessibility-Audit-Skill",
@@ -10356,7 +10371,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "lackeyjb/playwright-skill",
@@ -10366,7 +10384,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "woniu9524/open-web-bridge",
@@ -10746,7 +10767,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "mukul975/Anthropic-Cybersecurity-Skills",
@@ -12286,7 +12310,10 @@
       "linkType": "github",
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
-      "redistribution": "Link only. Inspect the destination license before copying code."
+      "redistribution": "Link only. Inspect the destination license before copying code.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
     },
     {
       "name": "NotMyself/claude-win11-speckit-update-skill",
@@ -13117,6 +13144,482 @@
       "source": "voltagent-directory",
       "verification": "Imported directory entry; destination and behavior not independently tested.",
       "redistribution": "Link only. Inspect the destination license before copying code."
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Task-specific guidance for code review, simplification, security and engineering quality.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "alirezarezvani/claude-skills",
+      "url": "https://github.com/alirezarezvani/claude-skills",
+      "description": "A multi-domain collection covering marketing, content, product work and software engineering.",
+      "category": "Reviewed repositories: Content Creation & Writing",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "MIT license text inspected; notices retained for copied packages.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public examples for document work, design, testing and developing reusable skills.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "asklokesh/loki-mode",
+      "url": "https://github.com/asklokesh/loki-mode",
+      "description": "An agent-based software development system; review its runtime and integration requirements.",
+      "category": "Reviewed repositories: Enterprise & Industry-Specific",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "atlassian/forge-skills",
+      "url": "https://github.com/atlassian/forge-skills",
+      "description": "Guidance for building Atlassian Forge applications and integrations.",
+      "category": "Reviewed repositories: Communication & Collaboration",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "description": "Browser automation infrastructure; a software tool rather than one standalone instruction file.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "browserbase/skills",
+      "url": "https://github.com/browserbase/skills",
+      "description": "Browserbase-related browser and web automation skills.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "coleam00/excalidraw-diagram-skill",
+      "url": "https://github.com/coleam00/excalidraw-diagram-skill",
+      "description": "Instructions and supporting resources for Excalidraw diagrams.",
+      "category": "Reviewed repositories: Design & Frontend",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "description": "A directory and skill collection spanning content, productivity and connected applications.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "elevenlabs/skills",
+      "url": "https://github.com/elevenlabs/skills",
+      "description": "Skills for ElevenLabs voice and audio workflows; provider setup is separate.",
+      "category": "Reviewed repositories: Creative & Media",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "firecrawl/skills",
+      "url": "https://github.com/firecrawl/skills",
+      "description": "Skills for Firecrawl web search, scraping and crawling workflows.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "getsentry/sentry-agent-skills",
+      "url": "https://github.com/getsentry/sentry-agent-skills",
+      "description": "Agent skills for working with Sentry and its product workflows.",
+      "category": "Reviewed repositories: DevOps & Infrastructure",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "getsentry/skills",
+      "url": "https://github.com/getsentry/skills",
+      "description": "Engineering skills covering code quality, review and development workflows.",
+      "category": "Reviewed repositories: Security & Compliance",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community resources for GitHub Copilot, including instructions, agents and skills.",
+      "category": "Reviewed repositories: DevOps & Infrastructure",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Google-maintained task guidance for working with its APIs and products.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "googleworkspace/cli",
+      "url": "https://github.com/googleworkspace/cli",
+      "description": "A Google Workspace CLI with agent-oriented skills and integration resources.",
+      "category": "Reviewed repositories: Productivity & Automation",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "hashicorp/agent-skills",
+      "url": "https://github.com/hashicorp/agent-skills",
+      "description": "HashiCorp skills for infrastructure workflows, including Terraform-related tasks.",
+      "category": "Reviewed repositories: DevOps & Infrastructure",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "HubSpot/agent-cli-skills",
+      "url": "https://github.com/HubSpot/agent-cli-skills",
+      "description": "HubSpot-oriented agent and CLI workflows; account access is configured separately.",
+      "category": "Reviewed repositories: Business & Marketing",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "huggingface/skills",
+      "url": "https://github.com/huggingface/skills",
+      "description": "Hugging Face skills for machine-learning tooling and platform workflows.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "A security-testing software system; review scope, runtime and authorization requirements.",
+      "category": "Reviewed repositories: Security & Compliance",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "makenotion/skills",
+      "url": "https://github.com/makenotion/skills",
+      "description": "Notion-maintained skills for organizing and working with workspace information.",
+      "category": "Reviewed repositories: Communication & Collaboration",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "mhattingpete/claude-skills-marketplace",
+      "url": "https://github.com/mhattingpete/claude-skills-marketplace",
+      "description": "A marketplace collection with development, data and productivity-oriented skills.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "michalparkola/tapestry-skills",
+      "url": "https://github.com/michalparkola/tapestry-skills",
+      "description": "Skills for extracting and working with articles and media-related information.",
+      "category": "Reviewed repositories: Document Processing",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "microsoft/azure-skills",
+      "url": "https://github.com/microsoft/azure-skills",
+      "description": "Azure-focused agent skills and MCP configuration resources.",
+      "category": "Reviewed repositories: Enterprise & Industry-Specific",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "description": "Coding-behavior guidance emphasizing restrained, focused changes; not a full application toolkit.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "NeoLabHQ/context-engineering-kit",
+      "url": "https://github.com/NeoLabHQ/context-engineering-kit",
+      "description": "Skills and workflow resources for planning, architecture and agent-assisted development.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "A development methodology and skill framework for planning, debugging and verification.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "MIT license text inspected; notices retained for copied packages.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "planetscale/database-skills",
+      "url": "https://github.com/planetscale/database-skills",
+      "description": "Database-oriented agent guidance from PlanetScale.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "remotion-dev/skills",
+      "url": "https://github.com/remotion-dev/skills",
+      "description": "Agent guidance for creating programmatic video with Remotion.",
+      "category": "Reviewed repositories: Creative & Media",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "sanjay3290/ai-skills",
+      "url": "https://github.com/sanjay3290/ai-skills",
+      "description": "A collection of AI workflow skills, including research and connected tools.",
+      "category": "Reviewed repositories: Data & Analytics",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "Shopify/agent-skills",
+      "url": "https://github.com/Shopify/agent-skills",
+      "description": "Shopify-maintained skills for platform-related development and workflows.",
+      "category": "Reviewed repositories: Business & Marketing",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "A broad skill collection with discovery and workflow tooling.",
+      "category": "Reviewed repositories: Development & Coding",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills",
+      "description": "Supabase-maintained guidance for database and platform tasks.",
+      "category": "Reviewed repositories: DevOps & Infrastructure",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills",
+      "description": "Security engineering and research skills from Trail of Bits.",
+      "category": "Reviewed repositories: Security & Compliance",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "trailofbits/skills-curated",
+      "url": "https://github.com/trailofbits/skills-curated",
+      "description": "A curated security skill collection; inspect individual sources and scope.",
+      "category": "Reviewed repositories: Security & Compliance",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills",
+      "description": "Guidance for React, web design and Vercel-related development workflows.",
+      "category": "Reviewed repositories: Design & Frontend",
+      "linkType": "github",
+      "source": "agnt-upstream-review-2026-12-04",
+      "verification": "GitHub repository metadata and README retrieved. Repository existence is not an execution or security audit.",
+      "redistribution": "Link only. Redistribution terms were not cleared in this update.",
+      "reviewReferences": [
+        "agnt-upstream-review-2026-12-04"
+      ]
+    }
+  ],
+  "additionalSources": [
+    {
+      "id": "agnt-upstream-review-2026-12-04",
+      "discoveryUrl": "https://agnt.gg/articles/agents/100-best-ai-agent-skills",
+      "verificationRecord": "data/agnt-source-review.json",
+      "approach": "Independently checked upstream repository metadata and README; original resource-level summaries."
     }
   ]
 }

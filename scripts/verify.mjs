@@ -28,7 +28,8 @@ for (const skill of lock.skills) {
   const folder = safePath(path.join(root, 'skills'), skill.name);
   const content = fs.readFileSync(path.join(folder, 'SKILL.md'), 'utf8');
   assert(content.startsWith('---'), `Missing frontmatter: ${skill.name}`);
-  assert(new RegExp(`^name: ${skill.name}\\s*$`, 'm').test(content), `Name mismatch: ${skill.name}`);
+  const declaredName = content.match(/^name:\s*(.+)\s*$/m)?.[1].trim().replace(/^(["'])(.*)\1$/, '$2');
+  assert.equal(declaredName, skill.name, `Name mismatch: ${skill.name}`);
   assert(/^description:\s*\S/m.test(content), `Missing description: ${skill.name}`);
   const trackedPaths = new Set();
   for (const file of [...skill.files, ...(skill.addedFiles ?? [])]) {
@@ -37,6 +38,10 @@ for (const skill of lock.skills) {
     const target = safePath(folder, file.path);
     const bytes = fs.readFileSync(target);
     assert.equal(hash(bytes), file.sha256, `Changed source file: ${skill.name}/${file.path}`);
+    if (file.gitBlobSha) {
+      const blobSha = crypto.createHash('sha1').update(Buffer.concat([Buffer.from(`blob ${bytes.length}\0`), bytes])).digest('hex');
+      assert.equal(blobSha, file.gitBlobSha, `Upstream Git blob mismatch: ${skill.name}/${file.path}`);
+    }
     if (file.bytes !== undefined) assert.equal(bytes.length, file.bytes);
     checkedFiles += 1;
   }
@@ -57,12 +62,25 @@ assert.equal(summary.directoryEntries, catalog.entries.length);
 assert.equal(new Set(catalog.entries.map(entry => entry.url)).size, catalog.entries.length);
 assert.equal(summary.directoryCategories, new Set(catalog.entries.map(entry => entry.category)).size);
 assert.equal(summary.directGitHubEntries, catalog.entries.filter(entry => new URL(entry.url).hostname === 'github.com').length);
+const reviewFile = path.join(root, 'data/agnt-source-review.json');
+if (fs.existsSync(reviewFile)) {
+  const review = JSON.parse(fs.readFileSync(reviewFile, 'utf8'));
+  assert.equal(review.summary.articleTopics, summary.agntReviewedTopics);
+  assert.equal(review.repositories.length, summary.agntReviewedRepositories);
+  assert.equal(new Set(review.repositories.map(repo => repo.repository.toLowerCase())).size, review.repositories.length);
+  assert.equal(review.repositories.filter(repo => repo.catalogAction === 'new repository URL added').length, review.summary.newRepositoryLinks);
+  assert.equal(review.repositories.reduce((count, repo) => count + repo.bundledSkillsAdded.length, 0), review.summary.bundledSkillsAdded);
+  for (const repo of review.repositories) {
+    assert(catalog.entries.some(entry => entry.url.toLowerCase() === repo.url.toLowerCase()), `Missing reviewed repository: ${repo.repository}`);
+    for (const name of repo.bundledSkillsAdded) assert(names.has(name), `Missing reviewed package: ${name}`);
+  }
+}
 for (const entry of catalog.entries) {
   assert(['https:', 'http:'].includes(new URL(entry.url).protocol));
   assert(entry.name && entry.description && entry.category && entry.verification);
 }
 
-const originalDocs = ['README.md', 'README.zh-CN.md', 'CONTRIBUTING.md', 'THIRD_PARTY_NOTICES.md', ...fs.readdirSync(path.join(root, 'docs')).filter(file => file.endsWith('.md')).map(file => `docs/${file}`)];
+const originalDocs = ['README.md', 'README.zh-CN.md', 'CONTRIBUTING.md', 'THIRD_PARTY_NOTICES.md', 'CHANGELOG.md', ...fs.readdirSync(path.join(root, 'docs')).filter(file => file.endsWith('.md')).map(file => `docs/${file}`)];
 let checkedLinks = 0;
 for (const file of originalDocs) {
   const body = read(file);

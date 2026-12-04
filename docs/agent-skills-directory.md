@@ -1,10 +1,10 @@
 # Agent Skills Directory
 
-Browse **1311 external resource entries** grouped into 78 source categories. This directory is a pinned reference snapshot, not a claim that every entry has been installed, audited, or tested. Some entries are tool integrations or skill bundles rather than one SKILL.md package.
+Browse **1347 external resource entries** grouped into 90 source categories. This directory combines an imported reference snapshot with independently reviewed repository links. Repository checks do not prove every included skill works in your environment. Entries can describe software, bundles or integrations rather than individual SKILL.md packages.
 
 Links marked `external` lead to third-party discovery pages rather than directly to GitHub. For bundled, integrity-checked folders, start with [the downloadable skills](../README.md#downloadable-agent-skills).
 
-The source revision, extraction rules and original license are recorded in [sources](sources.md) and [the MIT notice](../licenses/voltagent-MIT.txt).
+See [the new upstream review](agnt-skill-source-review.md), [pinned sources](sources.md) and [the original directory MIT notice](../licenses/voltagent-MIT.txt).
 
 Use your browser’s Find command (`Ctrl+F` or `Cmd+F`) to search by task, technology or skill name.
 
@@ -1552,3 +1552,75 @@ Use your browser’s Find command (`Ctrl+F` or `Cmd+F`) to search by task, techn
 - **[czlonkowski/n8n-validation-expert](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-validation-expert)** — Fix n8n validation errors with error catalog
 - **[czlonkowski/n8n-workflow-patterns](https://github.com/czlonkowski/n8n-skills/tree/main/skills/n8n-workflow-patterns)** — Workflow patterns for webhook, HTTP, database, and AI tasks
 - **[danoszz/penthera](https://github.com/danoszz/penthera/tree/main/skills/penthera)** — Offline rule-based security checks for repos, dependencies and agent configs
+
+## Reviewed repositories: Development & Coding
+
+- **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** — Task-specific guidance for code review, simplification, security and engineering quality.
+- **[anthropics/skills](https://github.com/anthropics/skills)** — Public examples for document work, design, testing and developing reusable skills.
+- **[browser-use/browser-use](https://github.com/browser-use/browser-use)** — Browser automation infrastructure; a software tool rather than one standalone instruction file.
+- **[ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)** — A directory and skill collection spanning content, productivity and connected applications.
+- **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** — Coding-behavior guidance emphasizing restrained, focused changes; not a full application toolkit.
+- **[NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)** — Skills and workflow resources for planning, architecture and agent-assisted development.
+- **[obra/superpowers](https://github.com/obra/superpowers)** — A development methodology and skill framework for planning, debugging and verification.
+- **[planetscale/database-skills](https://github.com/planetscale/database-skills)** — Database-oriented agent guidance from PlanetScale.
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** — A broad skill collection with discovery and workflow tooling.
+
+## Reviewed repositories: Content Creation & Writing
+
+- **[alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills)** — A multi-domain collection covering marketing, content, product work and software engineering.
+
+## Reviewed repositories: Enterprise & Industry-Specific
+
+- **[asklokesh/loki-mode](https://github.com/asklokesh/loki-mode)** — An agent-based software development system; review its runtime and integration requirements.
+- **[microsoft/azure-skills](https://github.com/microsoft/azure-skills)** — Azure-focused agent skills and MCP configuration resources.
+
+## Reviewed repositories: Communication & Collaboration
+
+- **[atlassian/forge-skills](https://github.com/atlassian/forge-skills)** — Guidance for building Atlassian Forge applications and integrations.
+- **[makenotion/skills](https://github.com/makenotion/skills)** — Notion-maintained skills for organizing and working with workspace information.
+
+## Reviewed repositories: Data & Analytics
+
+- **[browserbase/skills](https://github.com/browserbase/skills)** — Browserbase-related browser and web automation skills.
+- **[firecrawl/skills](https://github.com/firecrawl/skills)** — Skills for Firecrawl web search, scraping and crawling workflows.
+- **[google/skills](https://github.com/google/skills)** — Google-maintained task guidance for working with its APIs and products.
+- **[huggingface/skills](https://github.com/huggingface/skills)** — Hugging Face skills for machine-learning tooling and platform workflows.
+- **[mhattingpete/claude-skills-marketplace](https://github.com/mhattingpete/claude-skills-marketplace)** — A marketplace collection with development, data and productivity-oriented skills.
+- **[sanjay3290/ai-skills](https://github.com/sanjay3290/ai-skills)** — A collection of AI workflow skills, including research and connected tools.
+
+## Reviewed repositories: Design & Frontend
+
+- **[coleam00/excalidraw-diagram-skill](https://github.com/coleam00/excalidraw-diagram-skill)** — Instructions and supporting resources for Excalidraw diagrams.
+- **[vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)** — Guidance for React, web design and Vercel-related development workflows.
+
+## Reviewed repositories: Creative & Media
+
+- **[elevenlabs/skills](https://github.com/elevenlabs/skills)** — Skills for ElevenLabs voice and audio workflows; provider setup is separate.
+- **[remotion-dev/skills](https://github.com/remotion-dev/skills)** — Agent guidance for creating programmatic video with Remotion.
+
+## Reviewed repositories: DevOps & Infrastructure
+
+- **[getsentry/sentry-agent-skills](https://github.com/getsentry/sentry-agent-skills)** — Agent skills for working with Sentry and its product workflows.
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** — Community resources for GitHub Copilot, including instructions, agents and skills.
+- **[hashicorp/agent-skills](https://github.com/hashicorp/agent-skills)** — HashiCorp skills for infrastructure workflows, including Terraform-related tasks.
+- **[supabase/agent-skills](https://github.com/supabase/agent-skills)** — Supabase-maintained guidance for database and platform tasks.
+
+## Reviewed repositories: Security & Compliance
+
+- **[getsentry/skills](https://github.com/getsentry/skills)** — Engineering skills covering code quality, review and development workflows.
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** — A security-testing software system; review scope, runtime and authorization requirements.
+- **[trailofbits/skills](https://github.com/trailofbits/skills)** — Security engineering and research skills from Trail of Bits.
+- **[trailofbits/skills-curated](https://github.com/trailofbits/skills-curated)** — A curated security skill collection; inspect individual sources and scope.
+
+## Reviewed repositories: Productivity & Automation
+
+- **[googleworkspace/cli](https://github.com/googleworkspace/cli)** — A Google Workspace CLI with agent-oriented skills and integration resources.
+
+## Reviewed repositories: Business & Marketing
+
+- **[HubSpot/agent-cli-skills](https://github.com/HubSpot/agent-cli-skills)** — HubSpot-oriented agent and CLI workflows; account access is configured separately.
+- **[Shopify/agent-skills](https://github.com/Shopify/agent-skills)** — Shopify-maintained skills for platform-related development and workflows.
+
+## Reviewed repositories: Document Processing
+
+- **[michalparkola/tapestry-skills](https://github.com/michalparkola/tapestry-skills)** — Skills for extracting and working with articles and media-related information.
