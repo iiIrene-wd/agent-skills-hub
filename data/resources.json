@@ -1,0 +1,58 @@
+{
+  "resources": [
+    {
+      "repository": "VoltAgent/awesome-agent-skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "commit": "e299ea59dfc94372b4d779c1de4fe98424a27782",
+      "license": "MIT",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    },
+    {
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "license": "Per-folder license",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    },
+    {
+      "repository": "devohmycode/Skills-Atlas",
+      "url": "https://github.com/devohmycode/Skills-Atlas",
+      "description": "Browse every public Agent Skill grouped by theme, multi-select and install them through npx skills add.",
+      "commit": "5b8b459d4190b8542a390970fb62c8472a1602c7",
+      "license": "MIT",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    },
+    {
+      "repository": "currents-dev/playwright-best-practices-skill",
+      "url": "https://github.com/currents-dev/playwright-best-practices-skill",
+      "description": "AI Skill for Playwright Best Practices—made by Currents.dev",
+      "commit": "0b75b5835a87de1fdd202ba965f3bc5a27738fdf",
+      "license": "MIT",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    },
+    {
+      "repository": "nahid-sparktales/agent-dispatcher",
+      "url": "https://github.com/nahid-sparktales/agent-dispatcher",
+      "description": "Repository retrieval and context engine for Claude Code and Codex: finds relevant code, reuses project knowledge, and pairs each task with specialist skills and verification.",
+      "commit": "564c3f0e39d985a4388a4683dd491c919e968aa9",
+      "license": "MIT",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    },
+    {
+      "repository": "sowhan/skill-search",
+      "url": "https://github.com/sowhan/skill-search",
+      "description": "Semantic, on-demand skill retrieval for Claude Code — replaces the per-turn skill-listing token tax with a vector retriever over full skill descriptions.",
+      "commit": "4dc853c7d74d6fab4ccc3b417ca4e8e83ff73b66",
+      "license": "MIT",
+      "verifiedOn": "2026-12-04",
+      "status": "Repository README and tree inspected; tool behavior not executed"
+    }
+  ]
+}
